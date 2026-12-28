@@ -186,3 +186,7 @@ Available local checks passed: Python/PowerShell bootstrap syntax, Android XML,
 iOS entitlements parsing, execution of the actual extracted SQLite schema and
 its negative-balance / duplicate-receipt constraints, plus a lightweight source
 delimiter scan. These do not substitute for Flutter analysis or device testing.
+
+---
+
+Built by [Charles Pura](https://charlespuraportfolio.vercel.app) · [GitHub](https://github.com/charlespura)

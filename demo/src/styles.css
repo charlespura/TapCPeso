@@ -9,3 +9,7 @@
 #walkthrough-video{display:block;width:100%;aspect-ratio:16/9;background:#102d26}
 .video-foot{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 23px 18px;font-size:11px;line-height:1.7;color:#62766c}.video-foot a{color:#006b59;font-weight:650;white-space:nowrap}
 @media(max-width:610px){.watch-label{display:none}.watch-short{display:inline}.video-top{padding:14px}.video-top h2{font-size:15px}.video-foot{display:block;padding:12px 14px}.video-foot a{display:block;margin-top:7px}}
+
+/* "Built by Charles Pura" at the very bottom of the page. */
+.credit { margin: 0; padding: 0 1rem 1.5rem; text-align: center; font-size: 0.8rem; opacity: 0.8; }
+.credit a { color: inherit; text-decoration: underline; text-underline-offset: 0.2em; }
